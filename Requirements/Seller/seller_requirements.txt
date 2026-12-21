@@ -1,0 +1,41 @@
+ARTASTY - SELLER MODULE
+
+1. Overview
+The Seller module allows artists to manage
+their artwork and sell it through ARTASTY.
+
+2. Functional Requirements
+
+FR-SELLER-01:
+The system shall allow sellers to register.
+
+FR-SELLER-02:
+The system shall allow sellers to log in.
+
+FR-SELLER-03:
+The system shall allow sellers to create
+and manage artwork listings.
+
+FR-SELLER-04:
+The system shall allow sellers to upload
+artwork images and descriptions.
+
+FR-SELLER-05:
+The system shall allow sellers to update
+artwork prices and availability.
+
+FR-SELLER-06:
+The system shall allow sellers to view
+their sales and order information.
+
+3. Main Activities
+- Seller registration
+- Seller login
+- Add artwork
+- Edit artwork
+- Delete artwork
+- View orders
+- Manage artwork portfolio
+
+4. Project Status
+Requirements documentation in progress.
