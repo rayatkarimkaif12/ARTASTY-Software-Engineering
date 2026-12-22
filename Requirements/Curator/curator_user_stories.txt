@@ -1,0 +1,29 @@
+ARTASTY – ART CURATOR USER STORIES
+
+US-01: Curator Login
+
+As a curator, I want to log in so that I can access my workspace.
+
+US-02: View Artwork Submissions
+
+As a curator, I want to view submitted artwork so that I can review submissions.
+
+US-03: Review Artwork
+
+As a curator, I want to examine artwork details so that I can evaluate submissions.
+
+US-04: Approve Artwork
+
+As a curator, I want to approve artwork so that accepted submissions can proceed.
+
+US-05: Reject Artwork
+
+As a curator, I want to reject unsuitable artwork so that it is not published.
+
+US-06: Request Modifications
+
+As a curator, I want to request changes so that sellers can correct their submissions.
+
+US-07: Review History
+
+As a curator, I want to view previous decisions so that I can track my reviews.

@@ -1,0 +1,131 @@
+
+ARTASTY - SELLER TEST CASES
+
+1. Overview
+
+This document contains test cases for
+the ARTASTY Seller module.
+
+2. Test Cases
+
+TC-SELLER-01: Seller Registration
+Steps:
+1. Open registration page.
+2. Enter valid seller information.
+3. Submit the form.
+Expected Result:
+Seller account is created successfully.
+
+TC-SELLER-02: Seller Login
+Steps:
+1. Open login page.
+2. Enter valid credentials.
+3. Click login.
+Expected Result:
+Seller dashboard is displayed.
+
+TC-SELLER-03: Invalid Login
+Steps:
+1. Open login page.
+2. Enter incorrect credentials.
+3. Click login.
+Expected Result:
+An error message is displayed.
+
+TC-SELLER-04: Update Seller Profile
+Steps:
+1. Log in as seller.
+2. Open profile settings.
+3. Update profile information.
+4. Save changes.
+Expected Result:
+Profile information is updated.
+
+TC-SELLER-05: Create Portfolio
+Steps:
+1. Open portfolio management.
+2. Select create portfolio.
+3. Enter portfolio information.
+4. Save portfolio.
+Expected Result:
+Portfolio is created successfully.
+
+TC-SELLER-06: Upload Artwork
+Steps:
+1. Open artwork management.
+2. Select add artwork.
+3. Upload an image.
+4. Enter artwork details.
+5. Submit artwork.
+Expected Result:
+Artwork is submitted successfully.
+
+TC-SELLER-07: Edit Artwork
+Steps:
+1. Open artwork inventory.
+2. Select an artwork.
+3. Change artwork information.
+4. Save changes.
+Expected Result:
+Artwork information is updated.
+
+TC-SELLER-08: Delete Artwork
+Steps:
+1. Open artwork inventory.
+2. Select an artwork.
+3. Choose delete.
+4. Confirm deletion.
+Expected Result:
+Artwork is removed successfully.
+
+TC-SELLER-09: Manage Availability
+Steps:
+1. Open artwork inventory.
+2. Select an artwork.
+3. Change availability.
+4. Save changes.
+Expected Result:
+Artwork availability is updated.
+
+TC-SELLER-10: Customize Gallery
+Steps:
+1. Open gallery settings.
+2. Select displayed artworks.
+3. Change display order.
+4. Save changes.
+Expected Result:
+Gallery displays the selected artworks.
+
+TC-SELLER-11: View Sales and Orders
+Steps:
+1. Open seller dashboard.
+2. Navigate to sales and orders.
+Expected Result:
+Sales and order information is displayed.
+
+TC-SELLER-12: View Portfolio Statistics
+Steps:
+1. Open portfolio statistics.
+Expected Result:
+Available portfolio statistics are displayed.
+
+TC-SELLER-13: Submit Ownership Documents
+Steps:
+1. Open artwork verification.
+2. Select an artwork.
+3. Upload ownership documents.
+4. Submit documents.
+Expected Result:
+Documents are submitted for review.
+
+TC-SELLER-14: Update Social Media Links
+Steps:
+1. Open profile settings.
+2. Enter social media links.
+3. Save changes.
+Expected Result:
+Social media links are updated.
+
+3. Project Status
+
+Seller test case documentation completed.
