@@ -1,0 +1,103 @@
+ARTASTY - SELLER USER STORIES
+
+1. Overview
+
+This document describes the user stories
+for the ARTASTY Seller module.
+
+2. User Stories
+
+US-SELLER-01: Seller Registration
+
+As an artist,
+I want to register as a seller,
+So that I can join the ARTASTY marketplace.
+
+US-SELLER-02: Seller Login
+
+As a seller,
+I want to log into my account,
+So that I can access my seller dashboard.
+
+US-SELLER-03: Artwork Management
+
+As a seller,
+I want to create and manage artwork listings,
+So that I can sell my artwork online.
+
+US-SELLER-04: Artwork Upload
+
+As a seller,
+I want to upload artwork images and descriptions,
+So that buyers can view my creations.
+
+US-SELLER-05: Price and Availability
+
+As a seller,
+I want to update artwork prices and availability,
+So that buyers see accurate listing information.
+
+US-SELLER-06: Sales and Orders
+
+As a seller,
+I want to view my sales and order information,
+So that I can monitor my marketplace activities.
+
+US-SELLER-07: Artist Profile
+
+As an artist,
+I want to create and update my profile,
+So that buyers can learn about me.
+
+US-SELLER-08: Portfolio Management
+
+As an artist,
+I want to create and manage my portfolio,
+So that I can showcase my artwork.
+
+US-SELLER-09: Gallery Customization
+
+As an artist,
+I want to customize my artwork gallery,
+So that I can organize my portfolio.
+
+US-SELLER-10: Visitor Statistics
+
+As a seller,
+I want to view portfolio visitor statistics,
+So that I can understand visitor engagement.
+
+US-SELLER-11: Social Media Links
+
+As an artist,
+I want to update my social media links,
+So that visitors can explore my other platforms.
+
+US-SELLER-12: Artwork Ownership
+
+As an artist,
+I want to submit ownership information
+and supporting documents,
+So that my artwork can be reviewed.
+
+US-SELLER-13: Artwork Listings
+
+As a seller,
+I want to view my uploaded artwork listings,
+So that I can manage my inventory.
+
+US-SELLER-14: Delete Artwork
+
+As a seller,
+I want to delete unwanted artwork listings,
+So that I can maintain my portfolio.
+
+US-SELLER-15: Artwork Availability
+
+As a seller,
+I want to manage artwork availability,
+So that buyers know which artworks are available.
+
+3. Project Status
+
+Seller user stories documentation in progress.
