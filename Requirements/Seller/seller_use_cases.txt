@@ -1,0 +1,197 @@
+ARTASTY - SELLER USE CASES
+
+1. Overview
+
+This document describes the interactions between
+the Seller and the ARTASTY marketplace system.
+
+2. Actors
+
+Primary Actor:
+Seller / Artist
+
+Supporting Actor:
+ARTASTY System
+Administrator (for artwork review)
+
+3. Use Cases
+
+UC-SELLER-01: Seller Registration
+
+Precondition:
+The artist does not have an existing account.
+
+Main Flow:
+1. Artist opens the registration page.
+2. Artist enters required information.
+3. Artist submits the registration form.
+4. System validates the information.
+5. System creates the seller account.
+
+Alternative Flow:
+Invalid information displays an error message.
+
+UC-SELLER-02: Seller Login
+
+Precondition:
+Seller has an existing account.
+
+Main Flow:
+1. Seller opens the login page.
+2. Seller enters login credentials.
+3. System verifies the credentials.
+4. System opens the seller dashboard.
+
+Alternative Flow:
+Incorrect credentials display an error message.
+
+UC-SELLER-03: Manage Artist Profile
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens profile settings.
+2. System displays existing information.
+3. Seller updates profile details.
+4. Seller saves the changes.
+5. System updates the profile.
+
+UC-SELLER-04: Create Artwork Portfolio
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens portfolio management.
+2. Seller selects create portfolio.
+3. Seller enters portfolio information.
+4. Seller saves the portfolio.
+5. System displays the portfolio.
+
+UC-SELLER-05: Upload Artwork
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens artwork management.
+2. Seller selects add artwork.
+3. Seller uploads an artwork image.
+4. Seller enters artwork information.
+5. Seller provides price and availability.
+6. Seller submits the artwork.
+7. System validates and saves the listing.
+
+Alternative Flow:
+Missing or invalid information displays
+an appropriate validation message.
+
+UC-SELLER-06: Edit Artwork
+
+Precondition:
+Seller has an existing artwork listing.
+
+Main Flow:
+1. Seller opens artwork inventory.
+2. Seller selects an artwork.
+3. Seller edits artwork information.
+4. Seller saves the changes.
+5. System updates the listing.
+
+UC-SELLER-07: Delete Artwork
+
+Precondition:
+Seller has an existing artwork listing.
+
+Main Flow:
+1. Seller opens artwork inventory.
+2. Seller selects an artwork.
+3. Seller chooses delete.
+4. System requests confirmation.
+5. Seller confirms deletion.
+6. System removes the listing.
+
+Alternative Flow:
+Seller cancels deletion.
+The artwork remains available.
+
+UC-SELLER-08: Manage Artwork Availability
+
+Precondition:
+Seller has an existing artwork listing.
+
+Main Flow:
+1. Seller opens artwork inventory.
+2. Seller selects an artwork.
+3. Seller updates availability.
+4. Seller saves the changes.
+5. System updates the listing status.
+
+UC-SELLER-09: Customize Artwork Gallery
+
+Precondition:
+Seller has created a portfolio.
+
+Main Flow:
+1. Seller opens gallery settings.
+2. Seller selects displayed artworks.
+3. Seller changes their display order.
+4. Seller saves the changes.
+5. System updates the gallery.
+
+UC-SELLER-10: View Sales and Orders
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens sales and orders.
+2. System retrieves available information.
+3. System displays sales and order details.
+
+UC-SELLER-11: View Portfolio Statistics
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens portfolio statistics.
+2. System retrieves available statistics.
+3. System displays visitor information.
+
+UC-SELLER-12: Submit Artwork Ownership Documents
+
+Precondition:
+Seller has an artwork to submit for review.
+
+Main Flow:
+1. Seller opens artwork verification.
+2. Seller selects an artwork.
+3. Seller provides ownership information.
+4. Seller uploads supporting documents.
+5. Seller submits the information.
+6. System records the submission for review.
+
+UC-SELLER-13: Update Social Media Links
+
+Precondition:
+Seller is logged in.
+
+Main Flow:
+1. Seller opens profile settings.
+2. Seller enters social media links.
+3. Seller saves the changes.
+4. System updates the profile.
+
+4. Postconditions
+
+- Seller information is maintained.
+- Artwork listings are updated.
+- Portfolio information is available.
+- Submitted ownership documents are
+  available for administrative review.
+
+5. Project Status
+
+Seller use cases documentation in progress.
