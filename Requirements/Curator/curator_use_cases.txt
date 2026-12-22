@@ -1,0 +1,43 @@
+ARTASTY – ART CURATOR USE CASES
+
+UC-01: Curator Login
+
+Actor: Art Curator
+
+Description: The curator logs into the ARTASTY system using authorized credentials.
+
+UC-02: View Artwork Submissions
+
+Actor: Art Curator
+
+Description: The curator views artwork submitted by sellers for review.
+
+UC-03: Review Artwork
+
+Actor: Art Curator
+
+Description: The curator examines artwork information and evaluates the submission.
+
+UC-04: Approve Artwork
+
+Actor: Art Curator
+
+Description: The curator approves an artwork submission.
+
+UC-05: Reject Artwork
+
+Actor: Art Curator
+
+Description: The curator rejects an artwork submission.
+
+UC-06: Request Modifications
+
+Actor: Art Curator
+
+Description: The curator requests corrections from the seller.
+
+UC-07: View Review History
+
+Actor: Art Curator
+
+Description: The curator views previously reviewed submissions.

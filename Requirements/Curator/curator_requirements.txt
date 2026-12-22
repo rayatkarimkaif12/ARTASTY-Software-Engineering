@@ -1,0 +1,39 @@
+ARTASTY - ART CURATOR MODULE
+
+1. Overview
+
+The Art Curator module allows authorized curators to review artwork submissions from sellers. The curator examines artwork information and makes review decisions.
+
+2. Functional Requirements
+
+FR-CUR-01: The system shall allow authorized curators to log in.
+
+FR-CUR-02: The system shall allow curators to view submitted artwork.
+
+FR-CUR-03: The system shall display artwork details submitted by sellers.
+
+FR-CUR-04: The system shall allow curators to review artwork submissions.
+
+FR-CUR-05: The system shall allow curators to approve artwork submissions.
+
+FR-CUR-06: The system shall allow curators to reject artwork submissions.
+
+FR-CUR-07: The system shall allow curators to request modifications from sellers.
+
+FR-CUR-08: The system shall allow curators to provide review comments.
+
+FR-CUR-09: The system shall allow curators to view previous review records.
+
+3. Main Activities
+
+- Curator Login
+- View Submitted Artwork
+- Review Artwork
+- Approve Artwork
+- Reject Artwork
+- Request Modifications
+- View Review History
+
+4. Module Description
+
+The curator helps maintain the quality of artwork presented on the ARTASTY marketplace.
