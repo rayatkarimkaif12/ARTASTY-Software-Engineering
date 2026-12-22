@@ -1,0 +1,43 @@
+ARTASTY – ART CURATOR TEST CASES
+
+TC-01: Curator Login
+
+Action: Enter valid curator credentials.
+
+Expected Result: The curator accesses the workspace.
+
+TC-02: View Artwork
+
+Action: Open the artwork submission list.
+
+Expected Result: Submitted artwork is displayed.
+
+TC-03: Review Artwork
+
+Action: Open an artwork submission.
+
+Expected Result: Artwork details are displayed.
+
+TC-04: Approve Artwork
+
+Action: Select the approve option.
+
+Expected Result: The submission is marked as approved.
+
+TC-05: Reject Artwork
+
+Action: Select the reject option.
+
+Expected Result: The submission is marked as rejected.
+
+TC-06: Request Modifications
+
+Action: Submit a modification request.
+
+Expected Result: The request is recorded.
+
+TC-07: Review History
+
+Action: Open review history.
+
+Expected Result: Previous review records are displayed.
