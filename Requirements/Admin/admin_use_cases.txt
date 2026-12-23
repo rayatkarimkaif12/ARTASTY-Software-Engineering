@@ -1,0 +1,114 @@
+ARTASTY – ADMIN USE CASES
+
+Actor: Administrator
+
+UC-01: Access Admin Homepage
+
+Description: The administrator accesses the admin homepage to manage marketplace activities.
+
+Precondition: The administrator must be authenticated.
+
+Main Flow:
+1. The administrator logs into the system.
+2. The system validates the credentials.
+3. The system displays the admin homepage.
+
+Postcondition: The admin homepage is displayed.
+
+UC-02: View User List
+
+Description: The administrator views all registered users.
+
+Precondition: The administrator is logged in.
+
+Main Flow:
+1. The administrator selects User Management.
+2. The system retrieves the registered user list.
+3. The system displays user information.
+
+Postcondition: The user list is displayed.
+
+UC-03: Suspend or Deactivate Account
+
+Description: The administrator suspends or deactivates a user account.
+
+Precondition: The administrator is logged in and the user account exists.
+
+Main Flow:
+1. The administrator opens the user list.
+2. The administrator selects a user account.
+3. The administrator chooses Suspend or Deactivate.
+4. The system updates the account status.
+
+Postcondition: The account status is updated.
+
+UC-04: Verify Artist Registrations
+
+Description: The administrator reviews artist registration requests.
+
+Precondition: Artist registration information is available.
+
+Main Flow:
+1. The administrator opens Artist Verification.
+2. The system displays pending artist registrations.
+3. The administrator reviews the submitted information.
+4. The administrator verifies the artist registration.
+
+Postcondition: The artist verification status is updated.
+
+UC-05: Approve or Reject Listings
+
+Description: The administrator reviews artwork listings and makes approval decisions.
+
+Precondition: Artwork listings are available for review.
+
+Main Flow:
+1. The administrator opens Artwork Listings.
+2. The system displays pending artwork submissions.
+3. The administrator reviews an artwork listing.
+4. The administrator approves or rejects the listing.
+5. The system updates the listing status.
+
+Postcondition: The artwork listing is marked as approved or rejected.
+
+UC-06: Monitor Transaction Log
+
+Description: The administrator monitors marketplace transaction records.
+
+Precondition: Transaction records are available.
+
+Main Flow:
+1. The administrator opens Transaction Logs.
+2. The system retrieves transaction records.
+3. The administrator reviews the transaction information.
+
+Postcondition: Transaction records are displayed.
+
+UC-07: Review Dispute Cases
+
+Description: The administrator reviews dispute cases submitted by users.
+
+Precondition: Dispute cases are available.
+
+Main Flow:
+1. The administrator opens Dispute Management.
+2. The system displays available dispute cases.
+3. The administrator selects a dispute case.
+4. The system displays the case details.
+5. The administrator reviews the information.
+
+Postcondition: The dispute case details are reviewed.
+
+UC-08: Submit Case Resolution
+
+Description: The administrator submits a resolution for a dispute case.
+
+Precondition: The administrator has reviewed the dispute case.
+
+Main Flow:
+1. The administrator opens a reviewed dispute case.
+2. The administrator enters the resolution.
+3. The administrator submits the resolution.
+4. The system records the case resolution.
+
+Postcondition: The dispute resolution is recorded.
